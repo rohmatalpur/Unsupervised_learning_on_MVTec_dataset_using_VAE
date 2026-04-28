@@ -1,0 +1,15 @@
+Category   : cable
+AUROC      : 0.8347
+Beta       : 2.0
+Latent dim : 256
+Image size : 128
+Epochs     : 150
+
+              precision    recall  f1-score   support
+
+      Normal       0.62      0.83      0.71        58
+   Anomalous       0.86      0.68      0.76        92
+
+    accuracy                           0.74       150
+   macro avg       0.74      0.76      0.74       150
+weighted avg       0.77      0.74      0.74       150

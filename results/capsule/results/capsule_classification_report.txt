@@ -1,0 +1,15 @@
+Category   : capsule
+AUROC      : 0.6215
+Beta       : 2.0
+Latent dim : 256
+Image size : 128
+Epochs     : 150
+
+              precision    recall  f1-score   support
+
+      Normal       0.22      0.83      0.35        23
+   Anomalous       0.91      0.39      0.54       109
+
+    accuracy                           0.46       132
+   macro avg       0.57      0.61      0.45       132
+weighted avg       0.79      0.46      0.51       132

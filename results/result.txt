@@ -1,0 +1,58 @@
+Evaluating bottle…  (latent=256 img=128)    [test ]   83 images  (20 normal, 63 anomalous)
+AUROC = 0.9548
+  Evaluating cable…  (latent=256 img=128)    [test ]  150 images  (58 normal, 92 anomalous)
+AUROC = 0.8347
+  Evaluating capsule…  (latent=256 img=128)    [test ]  132 images  (23 normal, 109 anomalous)
+AUROC = 0.6215
+  Evaluating carpet…  (latent=512 img=128)    [test ]  117 images  (28 normal, 89 anomalous)
+AUROC = 0.4843
+  Evaluating grid…  (latent=512 img=64)    [test ]   78 images  (21 normal, 57 anomalous)
+AUROC = 0.7427
+  Evaluating hazelnut…  (latent=256 img=128)    [test ]  110 images  (40 normal, 70 anomalous)
+AUROC = 0.8607
+  Evaluating leather…  (latent=512 img=64)    [test ]  124 images  (32 normal, 92 anomalous)
+AUROC = 0.7734
+  Evaluating metal_nut…  (latent=256 img=128)    [test ]  115 images  (22 normal, 93 anomalous)
+AUROC = 0.6080
+  Evaluating pill…  (latent=256 img=128)    [test ]  167 images  (26 normal, 141 anomalous)
+AUROC = 0.7575
+  Evaluating screw…  (latent=256 img=128)    [test ]  160 images  (41 normal, 119 anomalous)
+AUROC = 0.8563
+  Evaluating tile…  (latent=512 img=64)    [test ]  117 images  (33 normal, 84 anomalous)
+AUROC = 0.6854
+  Evaluating toothbrush…  (latent=256 img=128)    [test ]   42 images  (12 normal, 30 anomalous)
+AUROC = 0.9806
+  Evaluating transistor…  (latent=256 img=128)    [test ]  100 images  (60 normal, 40 anomalous)
+AUROC = 0.8171
+  Evaluating wood…  (latent=512 img=64)    [test ]   79 images  (19 normal, 60 anomalous)
+AUROC = 0.8886
+  Evaluating zipper…  (latent=256 img=128)    [test ]  151 images  (32 normal, 119 anomalous)
+AUROC = 0.7983
+
+============================================================
+  MULTI-CATEGORY BENCHMARK — VAE Anomaly Detection
+  β=2.0  latent_dim=256  img_size=128
+============================================================
+  Category            AUROC   Normal   Anomaly
+  ---------------  --------  -------  --------
+  bottle             0.9548     20.0      63.0
+  cable              0.8347     58.0      92.0
+  capsule            0.6215     23.0     109.0
+  carpet             0.4843     28.0      89.0
+  grid               0.7427     21.0      57.0
+  hazelnut           0.8607     40.0      70.0
+  leather            0.7734     32.0      92.0
+  metal_nut          0.6080     22.0      93.0
+  pill               0.7575     26.0     141.0
+  screw              0.8563     41.0     119.0
+  tile               0.6854     33.0      84.0
+  toothbrush         0.9806     12.0      30.0
+  transistor         0.8171     60.0      40.0
+  wood               0.8886     19.0      60.0
+  zipper             0.7983     32.0     119.0
+  ---------------  --------
+  MEAN               0.7776
+  MIN                0.4843
+  MAX                0.9806
+============================================================
+✓ Saved → /kaggle/working/results/benchmark_all_categories.csv

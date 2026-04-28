@@ -1,0 +1,15 @@
+Category   : zipper
+AUROC      : 0.7983
+Beta       : 2.0
+Latent dim : 256
+Image size : 128
+Epochs     : 150
+
+              precision    recall  f1-score   support
+
+      Normal       0.45      0.78      0.57        32
+   Anomalous       0.93      0.75      0.83       119
+
+    accuracy                           0.75       151
+   macro avg       0.69      0.76      0.70       151
+weighted avg       0.83      0.75      0.77       151

@@ -1,0 +1,15 @@
+Category   : bottle
+AUROC      : 0.9548
+Beta       : 2.0
+Latent dim : 256
+Image size : 128
+Epochs     : 150
+
+              precision    recall  f1-score   support
+
+      Normal       0.71      1.00      0.83        20
+   Anomalous       1.00      0.87      0.93        63
+
+    accuracy                           0.90        83
+   macro avg       0.86      0.94      0.88        83
+weighted avg       0.93      0.90      0.91        83

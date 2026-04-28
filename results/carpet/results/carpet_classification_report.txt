@@ -1,0 +1,15 @@
+Category   : carpet
+AUROC      : 0.4843
+Beta       : 1.5
+Latent dim : 512
+Image size : 128
+Epochs     : 200
+
+              precision    recall  f1-score   support
+
+      Normal       0.33      0.57      0.42        28
+   Anomalous       0.82      0.63      0.71        89
+
+    accuracy                           0.62       117
+   macro avg       0.58      0.60      0.56       117
+weighted avg       0.70      0.62      0.64       117

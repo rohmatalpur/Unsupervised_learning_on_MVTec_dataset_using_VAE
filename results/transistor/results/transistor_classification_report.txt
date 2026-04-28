@@ -1,0 +1,15 @@
+Category   : transistor
+AUROC      : 0.8171
+Beta       : 2.0
+Latent dim : 256
+Image size : 128
+Epochs     : 150
+
+              precision    recall  f1-score   support
+
+      Normal       0.78      0.87      0.82        60
+   Anomalous       0.76      0.62      0.68        40
+
+    accuracy                           0.77       100
+   macro avg       0.77      0.75      0.75       100
+weighted avg       0.77      0.77      0.77       100

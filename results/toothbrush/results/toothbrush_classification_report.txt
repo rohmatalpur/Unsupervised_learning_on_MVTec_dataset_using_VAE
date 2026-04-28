@@ -1,0 +1,15 @@
+Category   : toothbrush
+AUROC      : 0.9806
+Beta       : 2.0
+Latent dim : 256
+Image size : 128
+Epochs     : 150
+
+              precision    recall  f1-score   support
+
+      Normal       0.80      1.00      0.89        12
+   Anomalous       1.00      0.90      0.95        30
+
+    accuracy                           0.93        42
+   macro avg       0.90      0.95      0.92        42
+weighted avg       0.94      0.93      0.93        42

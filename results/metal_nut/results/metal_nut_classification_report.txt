@@ -1,0 +1,15 @@
+Category   : metal_nut
+AUROC      : 0.6080
+Beta       : 2.0
+Latent dim : 256
+Image size : 128
+Epochs     : 150
+
+              precision    recall  f1-score   support
+
+      Normal       0.24      0.95      0.39        22
+   Anomalous       0.96      0.29      0.45        93
+
+    accuracy                           0.42       115
+   macro avg       0.60      0.62      0.42       115
+weighted avg       0.83      0.42      0.43       115

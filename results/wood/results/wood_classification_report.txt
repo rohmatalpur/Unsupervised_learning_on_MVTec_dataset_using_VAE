@@ -1,0 +1,15 @@
+Category   : wood
+AUROC      : 0.8886
+Beta       : 4.0
+Latent dim : 512
+Image size : 64
+Epochs     : 200
+
+              precision    recall  f1-score   support
+
+      Normal       0.82      0.74      0.78        19
+   Anomalous       0.92      0.95      0.93        60
+
+    accuracy                           0.90        79
+   macro avg       0.87      0.84      0.86        79
+weighted avg       0.90      0.90      0.90        79

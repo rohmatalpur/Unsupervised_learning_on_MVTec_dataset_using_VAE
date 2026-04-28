@@ -1,0 +1,13 @@
+{
+  "score_category": "bottle",
+  "img_size": 128,
+  "latent_dim": 256,
+  "beta": 2.0,
+  "epochs_trained": 137,
+  "best_val_loss": 219.63819885253906,
+  "auroc": 0.515079365079365,
+  "best_threshold": 1.4345375299453735,
+  "n_test_normal": 20,
+  "n_test_anomaly": 63,
+  "separation_d": 0.12694455847178793
+}

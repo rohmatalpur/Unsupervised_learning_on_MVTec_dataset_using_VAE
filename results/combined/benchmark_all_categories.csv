@@ -1,0 +1,16 @@
+category,auroc,n_test_normal,n_test_anomaly
+bottle,0.9548,20,63
+cable,0.8347,58,92
+capsule,0.6215,23,109
+carpet,0.4843,28,89
+grid,0.7427,21,57
+hazelnut,0.8607,40,70
+leather,0.7734,32,92
+metal_nut,0.608,22,93
+pill,0.7575,26,141
+screw,0.8563,41,119
+tile,0.6854,33,84
+toothbrush,0.9806,12,30
+transistor,0.8171,60,40
+wood,0.8886,19,60
+zipper,0.7983,32,119
